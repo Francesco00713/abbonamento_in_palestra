@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>abbonamento_palestra</title>
+</head>
+<body>
+    <form action="index.php">
+        <h1>ABBONAMENTO IN PALESTRA</h1>
+        <p>
+            Inserire i propri dati per completare l'iscrizione.
+        </p>
+        <br>
+        <br>
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" required>
+        <br>
+        <br>
+        <label for="eta">Età:</label>
+        <input type="number" name="eta" required>
+        <br>
+        <br>
+        <label for="pagamento">Frequenza di pagamento:</label>
+        <select name="frequenza">
+            <option value="mensile">Mensile</option>
+            <option value="bimestrale">Bimestrale</option>
+            <option value="trimestrale">Trimestrale</option>
+            <option value="annuale">Annuale</option>
+        </select>
+        <br>
+        <br>
+        <input type="submit">
+    </form>
+</body>
+</html>
